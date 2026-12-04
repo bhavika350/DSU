@@ -1,6 +1,6 @@
 
-vector<int>& parents;
-vector<int> & rank;
+vector<int> parents;
+vector<int> rank;
 
 int find(int x) {
     if(x == parents[x]) {
